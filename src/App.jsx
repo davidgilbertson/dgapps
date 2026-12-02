@@ -89,9 +89,10 @@ export default function App() {
       <main className="min-h-screen text-slate-900">
         <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-10">
           <header className="mb-8">
-            <h1 className="text-2xl text-slate-900">
-              A few personal projects from <strong>David Gilbertson</strong>
+            <h1 className="text-2xl font-semibold text-slate-900">
+              David Gilbertson
             </h1>
+            <p className="mt-1 text-base text-slate-600">Personal projects</p>
           </header>
 
           <section className="site-grid grid gap-5">
@@ -130,7 +131,7 @@ export default function App() {
                         href={site.sourceUrl}
                         target="_blank"
                         rel="noreferrer"
-                        className="mt-8 inline-flex items-center gap-2 text-sm font-medium text-slate-600 transition hover:text-slate-950 focus:outline-none focus-visible:ring-2 focus-visible:ring-slate-500"
+                        className="mt-8 inline-flex items-center gap-2 text-sm text-slate-600 transition hover:text-slate-950 focus:outline-none focus-visible:ring-2 focus-visible:ring-slate-500"
                     >
                       <GitHubIcon/>
                       <span>Source</span>

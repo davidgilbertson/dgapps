@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "description": "Personal sites home page",
   "main": "index.js",
+  "engines": {
+    "node": "26.x"
+  },
   "scripts": {
     "dev": "vite",
     "build": "vite build",
